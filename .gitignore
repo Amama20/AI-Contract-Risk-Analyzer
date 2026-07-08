@@ -1,0 +1,30 @@
+__pycache__/
+*.pyc
+
+.env
+
+# Database
+storage/app.db
+
+# Generated files
+storage/uploads/*
+storage/reports/*
+storage/vector_db/*
+
+# Keep empty folders
+!storage/uploads/.gitkeep
+!storage/reports/.gitkeep
+!storage/vector_db/.gitkeep
+
+# Python environment
+.venv/
+venv/
+
+# Python packages
+*.egg-info/
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store

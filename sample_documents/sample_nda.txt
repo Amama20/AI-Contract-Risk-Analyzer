@@ -1,0 +1,58 @@
+MUTUAL NON-DISCLOSURE AGREEMENT
+
+This Non-Disclosure Agreement ("Agreement") is entered into as of January 15, 2026, by and
+between Northwind Technologies Inc., a company incorporated under the laws of Delaware
+("Disclosing Party"), and Bluefield Analytics LLC ("Receiving Party"), collectively referred to
+as the "Parties."
+
+1. PURPOSE
+The Parties wish to explore a potential business relationship and, in connection with this
+opportunity, may disclose certain confidential and proprietary information to each other.
+
+2. CONFIDENTIALITY
+Each Party agrees to hold the other Party's Confidential Information in strict confidence and
+shall not disclose such information to any third party without prior written consent. The
+Receiving Party agrees to use reasonable efforts to protect the confidentiality of the
+Disclosing Party's information, consistent with how it protects its own confidential
+information, but in no event with less than reasonable care.
+
+3. TERM
+This Agreement shall remain in effect for a period of two (2) years from the Effective Date,
+unless terminated earlier in accordance with Section 6. This Agreement shall automatically
+renew for successive one (1) year periods unless either Party provides written notice of
+non-renewal at least thirty (30) days prior to the end of the then-current term.
+
+4. PAYMENT TERMS
+No fees are payable under this Agreement. Any future commercial arrangement between the
+Parties shall be governed by a separate written agreement specifying payment terms.
+
+5. OBLIGATIONS AND RESPONSIBILITIES
+Each Party shall be responsible for ensuring that its employees, contractors, and agents who
+receive Confidential Information are bound by confidentiality obligations no less protective
+than those set forth herein.
+
+6. TERMINATION
+Either Party may terminate this Agreement upon thirty (30) days' written notice to the other
+Party. Confidentiality obligations shall survive termination for a period of five (5) years.
+
+7. GOVERNING LAW
+This Agreement shall be governed by and construed in accordance with the laws of the State
+of Delaware, without regard to its conflict of law principles. Any dispute arising under this
+Agreement shall be resolved through binding arbitration.
+
+8. LIABILITY
+Neither Party shall be liable for indirect, incidental, or consequential damages arising from
+this Agreement, except in cases of willful misconduct or gross negligence.
+
+9. MISCELLANEOUS
+This Agreement constitutes the entire understanding between the Parties and may be amended
+only by a written instrument signed by both Parties. The Receiving Party acknowledges that
+any breach of this Agreement may cause irreparable harm to the Disclosing Party.
+
+IN WITNESS WHEREOF, the Parties have executed this Agreement as of the date first written
+above.
+
+Northwind Technologies Inc.                      Bluefield Analytics LLC
+By: _______________________                       By: _______________________
+Name: Sarah Whitfield                              Name: Daniel Reyes
+Title: Chief Executive Officer                     Title: Managing Partner

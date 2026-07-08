@@ -1,0 +1,142 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,500;0,600;0,700;1,500&family=Inter:wght@400;500;600;700&display=swap');
+
+:root {
+    --ink: #16241f;
+    --forest: #1f6f4e;
+    --forest-dark: #144a34;
+    --paper: #f7f5ef;
+    --paper-card: #ffffff;
+    --line: #dfd9c8;
+    --amber: #c9791c;
+    --red: #b3392b;
+    --muted: #6b7a72;
+}
+
+html, body, [class*="css"] {
+    font-family: 'Inter', sans-serif;
+    color: var(--ink);
+}
+
+.stApp {
+    background: var(--paper);
+}
+
+h1, h2, h3 {
+    font-family: 'Lora', serif !important;
+    color: var(--forest-dark) !important;
+    letter-spacing: -0.01em;
+}
+
+.brand-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    padding: 18px 26px;
+    background: linear-gradient(120deg, var(--forest-dark), var(--forest));
+    border-radius: 14px;
+    margin-bottom: 22px;
+    color: #fff;
+}
+.brand-header .mark {
+    font-family: 'Lora', serif;
+    font-weight: 700;
+    font-size: 1.6rem;
+    border: 2px solid rgba(255,255,255,0.6);
+    border-radius: 10px;
+    width: 46px; height: 46px;
+    display: flex; align-items: center; justify-content: center;
+}
+.brand-header .titles h1 { color: #fff !important; font-size: 1.3rem; margin: 0; }
+.brand-header .titles p { color: rgba(255,255,255,0.85); margin: 0; font-size: 0.85rem; }
+
+.card {
+    background: var(--paper-card);
+    border: 1px solid var(--line);
+    border-radius: 12px;
+    padding: 20px 22px;
+    margin-bottom: 16px;
+    box-shadow: 0 1px 2px rgba(20,74,52,0.04);
+}
+
+.badge {
+    display: inline-block;
+    padding: 3px 10px;
+    border-radius: 999px;
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.03em;
+    text-transform: uppercase;
+}
+.badge-low { background: #e5f2ea; color: var(--forest-dark); }
+.badge-medium { background: #fbeedc; color: var(--amber); }
+.badge-high { background: #fbe1de; color: var(--red); }
+.badge-critical { background: var(--red); color: #fff; }
+
+.risk-score-ring {
+    font-family: 'Lora', serif;
+    font-weight: 700;
+    font-size: 2.4rem;
+    color: var(--forest-dark);
+}
+
+.finding-card {
+    border-left: 4px solid var(--line);
+    padding: 10px 14px;
+    margin-bottom: 10px;
+    background: #fcfbf7;
+    border-radius: 6px;
+}
+.finding-card.sev-low { border-left-color: #67a884; }
+.finding-card.sev-medium { border-left-color: var(--amber); }
+.finding-card.sev-high { border-left-color: var(--red); }
+.finding-card.sev-critical { border-left-color: #7a1710; background: #fdf1ef; }
+
+.muted { color: var(--muted); font-size: 0.85rem; }
+
+section[data-testid="stSidebar"] {
+    background: #12211c;
+}
+section[data-testid="stSidebar"] * { color: #eef3ef !important; }
+
+div.stButton > button, .stDownloadButton > button {
+    background: var(--forest);
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-weight: 600;
+    padding: 0.5rem 1.1rem;
+}
+div.stButton > button:hover, .stDownloadButton > button:hover {
+    background: var(--forest-dark);
+    color: #fff;
+}
+/* Fix Streamlit text colors */
+.stApp,
+.stMarkdown,
+.stText,
+p,
+span,
+div {
+    color: #000000 !important;
+}
+
+/* Keep headings black */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #000000 !important;
+}
+
+/* Metric labels and values */
+[data-testid="stMetricLabel"],
+[data-testid="stMetricValue"] {
+    color: #0e0e0e !important;
+}
+
+/* Tabs text */
+button[data-baseweb="tab"] {
+    color: #12111150 !important;
+}
